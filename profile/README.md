@@ -22,6 +22,8 @@ deterministic, local, and working with any MCP client (Claude Code, Codex, Curso
 |---|---|
 | [**phpgraph**](https://github.com/Alpine-Ronin/phpgraph) | A knowledge graph of your PHP codebase, for AI coding agents. Static analysis over MCP: no LLM, no network, no embeddings, deterministic facts with a confidence level each. |
 | [**Airlock**](https://github.com/Alpine-Ronin/airlock) | Every agent command passes through it. An MCP server that lets any agent run shell commands on your machine, without trusting the agent with your machine. |
+| [**Kekkai**](https://github.com/Alpine-Ronin/kekkai) | Makes an AI coding agent's diff reviewable. The agent declares what it will change over MCP; edits outside that scope are refused, and the diff is reviewed and your checks run before it stops. |
+| [**bento**](https://github.com/Alpine-Ronin/laravel-bento) | Keeps a coding agent's PHP Laravel habits out of your Laravel for Rust code. Compile-tested traps, condensed rules and an MCP server that answers from the crate version your Cargo.lock pins. |
 
 ## Principles
 
